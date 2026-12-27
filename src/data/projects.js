@@ -1452,6 +1452,13 @@ export const projectList = [
     tags: ["Go", "Infrastructure as Code", "DevOps", "Cloud"],
   },
   {
+    name: "demo contribution",
+    imageSrc: "https://avatars.githubusercontent.com/u/1?s=200&v=4",
+    projectLink: "https://www.afv.com/best-fails-april-2025",
+    description: "just a demo for my first contribution.",
+    tags: ["JavaScript", "Good First Issue", "Beginner"],
+  },
+  {
     name: "Ansible",
     imageSrc: "https://avatars.githubusercontent.com/u/1507452?s=200&v=4",
     projectLink: "https://github.com/ansible/ansible",
